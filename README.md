@@ -1,6 +1,6 @@
 # Frenchy's Enhancements
 
-Quality-of-life improvements for Foundry VTT 13 and 14. The module is independent of Zoom/Pan Options.
+Quality-of-life improvements for Foundry VTT 13 and 14.
 
 It needs the [libWrapper](https://github.com/ruipin/fvtt-lib-wrapper) module.
 
@@ -66,7 +66,11 @@ Hold Shift while placing a waypoint to skip snapping. Escape still closes window
 
 ## Install
 
-Copy or symlink this folder into your Foundry `Data/modules` directory as `frenchy-enhancements`. Enable **Frenchy's Enhancements** and **libWrapper** in Module Management, then reload.
+In the Foundry setup screen, choose **Install Module** and paste this manifest URL:
+
+```
+https://github.com/PsychoH13/frenchy-foundry-vtt-enhancements/raw/master/module.json
+```
 
 ## Development
 

@@ -16,12 +16,12 @@
       "path": "lang/en.json"
     }
   ],
-  "url": "https://github.com/PsychoH13/frenchy-enhancements",
-  "manifest": "https://github.com/PsychoH13/frenchy-enhancements/raw/master/module.json",
-  "download": "https://github.com/PsychoH13/frenchy-enhancements/archive/master.zip",
-  "license": "https://github.com/PsychoH13/frenchy-enhancements/blob/master/LICENSE",
-  "readme": "https://github.com/PsychoH13/frenchy-enhancements/blob/master/README.md",
-  "bugs": "https://github.com/PsychoH13/frenchy-enhancements/issues",
+  "url": "https://github.com/PsychoH13/frenchy-foundry-vtt-enhancements",
+  "manifest": "https://github.com/PsychoH13/frenchy-foundry-vtt-enhancements/raw/master/module.json",
+  "download": "https://github.com/PsychoH13/frenchy-foundry-vtt-enhancements/archive/master.zip",
+  "license": "https://github.com/PsychoH13/frenchy-foundry-vtt-enhancements/blob/master/LICENSE",
+  "readme": "https://github.com/PsychoH13/frenchy-foundry-vtt-enhancements/blob/master/README.md",
+  "bugs": "https://github.com/PsychoH13/frenchy-foundry-vtt-enhancements/issues",
   "authors": [
     {
       "name": "PsychoH13"
