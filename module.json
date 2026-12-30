@@ -1,0 +1,39 @@
+{
+  "id": "frenchy-enhancements",
+  "title": "Frenchy's Enhancements",
+  "description": "Quality-of-life enhancements for canvas controls (configurable scroll actions), window positioning, and pathing.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/styles.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "https://github.com/PsychoH13/frenchy-enhancements",
+  "manifest": "https://github.com/PsychoH13/frenchy-enhancements/raw/master/module.json",
+  "download": "https://github.com/PsychoH13/frenchy-enhancements/archive/master.zip",
+  "license": "https://github.com/PsychoH13/frenchy-enhancements/blob/master/LICENSE",
+  "readme": "https://github.com/PsychoH13/frenchy-enhancements/blob/master/README.md",
+  "bugs": "https://github.com/PsychoH13/frenchy-enhancements/issues",
+  "authors": [
+    {
+      "name": "PsychoH13"
+    }
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "lib-wrapper",
+        "type": "module",
+        "manifest": "https://github.com/ruipin/fvtt-lib-wrapper/releases/latest/download/module.json"
+      }
+    ]
+  }
+}

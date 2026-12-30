@@ -1,0 +1,94 @@
+/*
+ * The UI columns are stacking contexts at --z-index-app (30). Windows are
+ * appended to document.body, so a collapsed window paints over those columns
+ * unless its z-index is lower. #interface cannot take a z-index of its own:
+ * it covers the board, and the hit test would land on it instead of the canvas.
+ * Expanded windows stay at --z-index-window (100) and above.
+ *
+ * Token Action HUD is its own window (#token-action-hud-app) with Foundry's
+ * faded-ui class, and its own stylesheet puts it at z-index 20 or 100. A sheet
+ * that paints over it receives the pointer, so the bar fades. Hold the bar just
+ * under tooltips while frenchy-token-hud-layering is on. A bar docked inside a
+ * UI column stays in that column's stacking context; this rule lifts the
+ * floating bar, which is appended to body.
+ */
+/* A fixed height has to be able to shrink the scrolling list inside the popout. */
+body.frenchy-popout-size .sidebar-popout.application .window-content,
+body.frenchy-popout-size .sidebar-popout.application .window-content > *,
+body.frenchy-popout-size .sidebar-popout.application .directory-list,
+body.frenchy-popout-size .sidebar-popout.application .chat-scroll,
+body.frenchy-popout-size .sidebar-popout.application .combat-tracker {
+  min-height: 0;
+}
+
+body.frenchy-hub-layering .application.minimized,
+body.frenchy-hub-layering .app.minimized,
+body.frenchy-hub-layering .window-app.minimized {
+  z-index: 25 !important;
+}
+
+body.frenchy-token-hud-layering #token-action-hud-app {
+  z-index: calc(var(--z-index-tooltip) - 1) !important;
+}
+
+.standard-form .form-group:has(input[name="frenchy-enhancements.tokenHudLayering"]:disabled) {
+  opacity: 0.65;
+}
+
+/* The configure button sits on its own line under the enable hint.
+   Leaving it out of .form-fields keeps the checkbox on the label row. */
+.standard-form .form-group > .frenchy-scroll-menu {
+  flex: 0 0 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.standard-form .form-group > .frenchy-scroll-menu > button {
+  flex: none;
+}
+
+.frenchy-scroll-config {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.25rem;
+}
+
+.frenchy-scroll-config table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.frenchy-scroll-config th,
+.frenchy-scroll-config td {
+  padding: 0.4rem 0.5rem;
+  text-align: center;
+  border-bottom: 1px solid var(--color-border-dark, rgba(0, 0, 0, 0.2));
+}
+
+.frenchy-scroll-config th:first-child,
+.frenchy-scroll-config td:first-child {
+  text-align: left;
+}
+
+.frenchy-scroll-config .priority {
+  font-variant-numeric: tabular-nums;
+  opacity: 0.7;
+  margin-right: 0.35rem;
+}
+
+.frenchy-scroll-config .hint,
+.frenchy-scroll-config .warning {
+  margin: 0;
+}
+
+.frenchy-scroll-config .warning {
+  color: var(--color-level-warning, #c45c26);
+}
+
+.frenchy-scroll-config footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
